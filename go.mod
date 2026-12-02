@@ -1,4 +1,4 @@
-module github.com/xmidt-org/mitto
+module github.com/rdkcentral/mitto
 
 go 1.24.0
 

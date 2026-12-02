@@ -2,12 +2,15 @@
 
 mitto provides a simple API around application event handling
 
-[![Build Status](https://github.com/xmidt-org/mitto/workflows/CI/badge.svg)](https://github.com/xmidt-org/mitto/actions)
-[![codecov.io](http://codecov.io/github/xmidt-org/mitto/coverage.svg?branch=main)](http://codecov.io/github/xmidt-org/mitto?branch=main)
-[![Go Report Card](https://goreportcard.com/badge/github.com/xmidt-org/mitto)](https://goreportcard.com/report/github.com/xmidt-org/mitto)
-[![Apache V2 License](http://img.shields.io/badge/license-Apache%20V2-blue.svg)](https://github.com/xmidt-org/mitto/blob/main/LICENSE)
-[![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=xmidt-org_mitto&metric=alert_status)](https://sonarcloud.io/dashboard?id=xmidt-org_mitto)
-[![PkgGoDev](https://pkg.go.dev/badge/github.com/xmidt-org/mitto)](https://pkg.go.dev/github.com/xmidt-org/mitto)
+[![Build Status](https://github.com/rdkcentral/mitto/workflows/CI/badge.svg)](https://github.com/rdkcentral/mitto/actions)
+[![Go Report Card](https://goreportcard.com/badge/github.com/rdkcentral/mitto)](https://goreportcard.com/report/github.com/rdkcentral/mitto)
+[![Apache V2 License](http://img.shields.io/badge/license-Apache%20V2-blue.svg)](https://github.com/rdkcentral/mitto/blob/main/LICENSE)
+[![PkgGoDev](https://pkg.go.dev/badge/github.com/rdkcentral/mitto)](https://pkg.go.dev/github.com/rdkcentral/mitto)
+
+> [!NOTE]
+> This repository moved from [xmidt-org/mitto](https://github.com/xmidt-org/mitto).
+> The Go module path is now `github.com/rdkcentral/mitto`. To migrate, change
+> imports of `github.com/xmidt-org/mitto` to `github.com/rdkcentral/mitto`.
 
 ## Summary
 
@@ -29,7 +32,7 @@ sends events to clients, where clients supply one or more listeners.
 The easiest way to use `mitto` is to include it in a type that manages events and listeners:
 
 ```go
-import github.com/xmidt-org/mitto
+import github.com/rdkcentral/mitto
 
 type Event {
     // stuff
@@ -114,7 +117,7 @@ By participating, you agree to this Code.
 
 ## Install
 
-go get github.com/xmidt-org/mitto@latest
+go get github.com/rdkcentral/mitto@latest
 
 ## Contributing
 

@@ -10,9 +10,12 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 jobs:
   release:
     # yamllint disable-line
-    uses: xmidt-org/shared-go/.github/workflows/auto-releaser.yml@9e3ceb64bce1b019cc4736d0e5e1c1d8c19ebcb9 # v4.13.24
+    uses: rdkcentral/shared-go/.github/workflows/auto-releaser.yml@50dfedc09d754fd63afa8a1962ac84205e8a9715 # v5.0.0
+    with:
+      release-workflow: ci.yml
     secrets: inherit
